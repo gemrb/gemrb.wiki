@@ -562,5 +562,4 @@ Area Notes:
     portal to the fortress
   - Ignus does not talk, just goes straight for the kill
   - Clicking on it tells you to kill ignus, even when he's dead....
-  - **IMPORTANT**: You still respawn if you die in the final fight
-    - nothing (dlg, script) seems to call SetNamelessDeath (which can disable that), so check if there's anything interesting in the area ini
+  - **IMPORTANT**: [You still respawn if you die in the final fight](https://github.com/gemrb/gemrb/issues/438)
