@@ -6,6 +6,7 @@ Contents:
 - [IWD2 CLABs](https://github.com/gemrb/gemrb/wiki/IWD2-CLABs)
 - [Old GSOC ideas](https://github.com/gemrb/gemrb/wiki/Old-GSOC-ideas)
 - [Networking planning](https://github.com/gemrb/gemrb/wiki/Networking-planning)
+- [Old 3rd party Launcher](https://github.com/gemrb/gemrb/wiki/Old-3rd-party-Launcher)
 
 
 
