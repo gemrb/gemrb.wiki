@@ -24,3 +24,6 @@ documented here already.
 
 For the purposes of this section, I am using Baldurs Gate with ToSC
 expansion installed; Version 1.3.5521.
+
+# Notes
+Migration from SoA to ToB sets StartMP = 1 for multiplayer games.
