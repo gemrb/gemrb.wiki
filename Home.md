@@ -4,5 +4,8 @@ Contents:
 - [PST Quests](https://github.com/gemrb/gemrb/wiki/PST-Quests)
 - [Old personal pages](https://github.com/gemrb/gemrb/wiki/Old-personal-pages)
 - [IWD2 CLABs](https://github.com/gemrb/gemrb/wiki/IWD2-CLABs)
+- [Old GSOC ideas](https://github.com/gemrb/gemrb/wiki/Old-GSOC-ideas)
+- [Networking planning](https://github.com/gemrb/gemrb/wiki/Networking-planning)
+
 
 
