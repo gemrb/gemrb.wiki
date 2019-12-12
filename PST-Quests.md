@@ -306,9 +306,7 @@ AR1700:Main Corridors - AR1800:Tomb
 
 Area Notes:
 
-  - The two infected ghouls do not spawn varghouilles when then die
-      - **RESEARCH** there's nothing in their scripts or the area script
-        or the area ini ...
+  - You do not get separated from your party members upon entering the tomb
 
 Area Playability Index(tm): B , As refreshing as a toke from the Abyssal
 Pipe
