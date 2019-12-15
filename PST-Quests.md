@@ -306,7 +306,7 @@ AR1700:Main Corridors - AR1800:Tomb
 
 Area Notes:
 
-  - You do not get separated from your party members upon entering the tomb
+  - ~~You do not get separated from your party members upon entering the tomb~~
 
 Area Playability Index(tm): B , As refreshing as a toke from the Abyssal
 Pipe
@@ -324,9 +324,11 @@ AR0403
 
 Area Notes:
 
-  - The hive scavenger that suggests you sneak out completely vanishes
-    when you have spoken to her
+  - ~~The hive scavenger that suggests you sneak out completely vanishes
+    when you have spoken to her~~
       - standard practice; what is supposed to happen?
+      - ^^ this wasn't so much a bug, just unexpected behaviour because usually the actors seem to make an effort to walk towards a door or something, or maybe they just randomwalk in the original infinity engine, so it seems like they are doing something rather than just blipping out of existence 
+
 
 Quests:
 
