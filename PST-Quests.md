@@ -41,23 +41,23 @@ Area Notes:
 
 Quests:
 
-  - ~~[Help Sev'Tai get her revenge](/quest/pst/helpsevtai)~~ - **GOOD**
+  - ~~[Help Sev'Tai get her revenge](/quest/pst/helpsevtai)~~ - **GOOD as of 12/2019**
   - ~~[Find Craddock for Baen the Sender](/quest/pst/findcraddock)~~ -
-    **GOOD**
-  - ~~[Find a way to help Ingress](/quest/pst/helpingress)~~ - **GOOD**
+    **GOOD as of 12/2019**
+  - ~~[Find a way to help Ingress](/quest/pst/helpingress)~~ - **GOOD as of 12/2019**
   - ~~[Free Angyar from his Dead Contract and return it to him and his
     wife](/quest/pst/helpangyar)~~ - **GOOD**
   - ~~[Find the "source" of Pharod's bodies for
     Emoric](/quest/pst/helpemoric)~~ **GOOD**
   - ~~[Talk to Norochj for Emoric, and do what Norochj asks of
-    you](/quest/pst/findthief)~~ - **GOOD**
+    you](/quest/pst/findthief)~~ - **GOOD as of 12/2019**
   - ~~[Track down a thief disguised as a
-    Dustman](/quest/pst/findthief)~~ - **GOOD**
+    Dustman](/quest/pst/findthief)~~ - **GOOD as of 12/2019**
   - ~~[Speak to Awaiting Death on behalf of
-    Emoric](/quest/pst/helpawaitingdeath)~~ - **GOOD**
+    Emoric](/quest/pst/helpawaitingdeath)~~ - **GOOD as of 12/2019**
   - ~~[Speak to Sere on behalf of
-    Emoric](/quest/pst/helpseretheskeptic)~~ - **GOOD**
-  - ~~[Find Soego for Emoric](/quest/pst/findsoego)~~ **GOOD**
+    Emoric](/quest/pst/helpseretheskeptic)~~ - **GOOD as of 12/2019**
+  - ~~[Find Soego for Emoric](/quest/pst/findsoego)~~ **GOOD as of 12/2019**
   - ~~[Go to cathedral located at the center of the
     Hive](/quest/pst/cathedralofaoskar)~~ **GOOD**
     (AR3006D)
@@ -77,9 +77,9 @@ Area Notes:
 Quests:
 
   - [Look into the matter of the mausoleum's walking
-    dead](/quest/pst/defeatstrahan) **GOOD**
+    dead](/quest/pst/defeatstrahan) **GOOD as of 12/2019**
   - [Defeat the intruder in the Mausoleum for the Guardian
-    Spirit](/quest/pst/defeatstrahan) **GOOD**
+    Spirit](/quest/pst/defeatstrahan) **12/2019 : Quest doable, just problems with magic remaining**
 
 Area Playability Index(tm): A-
 
@@ -92,8 +92,8 @@ Area Notes:
 
 Quests:
 
-  - ~~[Resolve bar tab](/quest/pst/resolvetab)~~ **GOOD**
-  - ~~[Deliver box to Brasken](/quest/pst/dontopenthebox)~~ **GOOD**
+  - ~~[Resolve bar tab](/quest/pst/resolvetab)~~ **GOOD as of 12/2019**
+  - ~~[Deliver box to Brasken](/quest/pst/dontopenthebox)~~ **GOOD as of 12/2019**
 
 Area Playability Index(tm): A- , Like basking in front of a warm glowing
 supplicant
@@ -108,14 +108,14 @@ Area Notes:
 
 Quests:
 
-  - ~~[Find Jhelai for Craddock](/quest/pst/helpcraddock)~~ **GOOD**
+  - ~~[Find Jhelai for Craddock](/quest/pst/helpcraddock)~~ **GOOD as of 12/2019**
   - ~~[Remove Reekwind's "curse of stench"](/quest/pst/helpreekwind)~~
     **GOOD**
   - ~~[Find a tombstone for the Crier of
     Es-Annon](/quest/pst/helpcrierofesannon)~~ **GOOD**
   - ~~[Kill the wererat in Phineas' basement](/quest/pst/helpphineas)~~
     **GOOD as of 12/2019**
-  - ~~[Deliver box to Shilandra](/quest/pst/dontopenthebox)~~ **GOOD**
+  - ~~[Deliver box to Shilandra](/quest/pst/dontopenthebox)~~ **GOOD as of 12/2019**
   - ~~[Find a gardner who has Mebbeth's herbs](/quest/pst/learntheart)~~
     **GOOD as of 12/2019**
   - ~~[Find Meir'am, get the ink for Mebbeth](/quest/pst/learntheart)~~
@@ -134,12 +134,12 @@ Area Notes:
 
 Quests:
 
-  - ~~[Retrieve Porphiron's necklace](/quest/pst/helpporphiron)~~ **GOOD**
+  - ~~[Retrieve Porphiron's necklace](/quest/pst/helpporphiron)~~ **GOOD as of 12/2019**
   - ~~[Get rid of Nestor for Arlo, the Flophouse
     Slumlord](/quest/pst/helparlo)~~ **GOOD as of 12/2019**
   - ~~[Find Nestor's fork](/quest/pst/verily_shall_i_scour_the_length_and_breadth_of_the_multiverse_for_this_unique_artefact_of_silverware_and_deliver_it_unmolested_to_its_rightful_and_proper_custodian_for_i_am_a_beacon_of_good_and_virtue)~~
     **GOOD as of 12/2019**
-  - ~~[Deliver box to Ku'atraa](/quest/pst/dontopenthebox)~~ **GOOD**
+  - ~~[Deliver box to Ku'atraa](/quest/pst/dontopenthebox)~~ **GOOD as of 12/2019**
 
 Area Playability Index: B- , Still a darn sight better than taking a
 fork in the eye
@@ -150,7 +150,7 @@ Area Notes:
 
 Quests:
 
-  - [Talk to Mar about the box](/quest/pst/dontopenthebox) **GOOD** - Found him in the flophouse quarter though...
+  - [Talk to Mar about the box](/quest/pst/dontopenthebox) **GOOD**
     
   - [Rotten William wants Krystall dead](/quest/pst/resolvegangwar)
     **GOOD**
@@ -183,7 +183,7 @@ Quests:
   - ~~[Find a spell ruby for Jarym](/quest/pst/helpjarym)~~ **GOOD**
   - ~~[Find Amarysse for Nodd](/quest/pst/findamarysse)~~ **GOOD**
   - ~~[Learn the ways of the Art from Mebbeth](/quest/pst/learntheart)~~
-    **GOOD**
+    **GOOD as of 12/2019**
   - ~~[Find the herbs that Mebbeth needs](/quest/pst/learntheart)~~
     **GOOD as of 12/2019**
   - ~~[Get Mebbeth's wash from Giscorl](/quest/pst/learntheart)~~ **GOOD as of 12/2019**
@@ -200,9 +200,6 @@ AR0108: Trash Warrens - AR0109:Village - AR0110: Pharod's Court
 
 Area Notes:
 
-  - we're not using APP\_BUDDY anywhere (another pst specialty), just
-    setting it. Check how other AppearanceFlags are used and try pissing
-    others (of the same group) off on death.
   - The door at the south east (to the drowned dead, with Barr) should
     be locked after you get through
       - **RESEARCH**, does returning from the next area immediately show
@@ -231,8 +228,6 @@ AR1403:Dismembered Crypt - AR1404:Underchamber - AR1405:Crypt of the
 Embraced
 
 Area Notes:
-
-
 
 Quests:
 
