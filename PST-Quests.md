@@ -5,43 +5,7 @@ See Also:
 
 # Torment Quest Overview
 
-This page is HEAVY ON SPOILERS, be warned.
-
-The page <http://shrines.rpgclassics.com/pc/planescape/quests.shtml> is
-a handy brief overview of the many game quests.This relates to quests
-that are actually logged in the journal. There are many, many small side
-tasks, but the point of this page is to keep a basic picture of how
-completable the game is. Considering that even such a simple task as
-finding a fork can have far reaching consequences in the world of
-Planescape:Torment, it may be helpful to collect any issues for each
-quest individually here so that testers can share their experiences.
-
-Only if a quest is absolutely critical to being able to complete the
-main game path, should it be marked in bold. The links to each quest
-page can be used to record details of how a quest should play out,
-problems encountered, logs/crash traces, helpful information etc, if
-more needs to be said than can fit in a small note. For the sake of
-brevity, quests that are closely knit or chained together link to the
-same page.
-
-If you can complete a quest exactly as in the original game, mark it
-**GOOD**, along with the gemrb version you used.
-Conversely, if a Quest is broken or does not quite work as intended,
-mark it **BAD**. If it was working previously, please
-add the version that broke it. In theory, once all quests are marked
-**GOOD**, the game will be completable.
-
-Areas that currently break the flow of the game are:
-
-  - None known :)
-
-Bugs that severely affect gameplay are:
-
-  - Magic is unstable, with buggy projectiles, eg. ball lightning and
-    adders kiss, extremely long blinding screen fades, unimplemented
-    stuff.
-  - The interface needs a degree of improvement - however fixing the
-    game is more of a priority
+This page is based on the overview of areas and quests at <http://shrines.rpgclassics.com/pc/planescape/quests.shtml> and is used to note their status regarding completeability, they do not represent all of the things you can do in the game, but all of the things required to complete the game are on this list. If there are any false positives on this list, please report them on the bug tracker!
 
 ## Mortuary
 
