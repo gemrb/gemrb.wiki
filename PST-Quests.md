@@ -21,11 +21,11 @@ Area Notes:
 
 Quests:
 
-  - **[Find "Pharod"](/quest/pst/findpharod)** **GOOD**
+  - **[Find "Pharod"](/quest/pst/findpharod)** **GOOD as of 12/2019**
   - **[Find your missing journal](/quest/pst/findjournal)** **GOOD**
   - ~~[Fetch Embalming Fluid and Needle for
-    Ei-Vene](/quest/pst/eivene)~~ - **GOOD**
-  - [Fetch Embalming Key for Vaxis](/quest/pst/vaxis_key) **GOOD**
+    Ei-Vene](/quest/pst/eivene)~~ - **GOOD as of 12/2019**
+  - [Fetch Embalming Key for Vaxis](/quest/pst/vaxis_key) **GOOD as of 12/2019**
 
 Area Playability Index(tm) : B- , Could use a little salt with that
 cured arm
@@ -72,6 +72,7 @@ AR0208: Mausoleum Corridors - AR0209:Mage Hideout
 Area Notes:
 
   - Skeletons seem extremely tough compared to stock PST
+  - Usual magic woes apply
 
 Quests:
 
@@ -113,13 +114,13 @@ Quests:
   - ~~[Find a tombstone for the Crier of
     Es-Annon](/quest/pst/helpcrierofesannon)~~ **GOOD**
   - ~~[Kill the wererat in Phineas' basement](/quest/pst/helpphineas)~~
-    **GOOD**
+    **GOOD as of 12/2019**
   - ~~[Deliver box to Shilandra](/quest/pst/dontopenthebox)~~ **GOOD**
   - ~~[Find a gardner who has Mebbeth's herbs](/quest/pst/learntheart)~~
-    **GOOD**
+    **GOOD as of 12/2019**
   - ~~[Find Meir'am, get the ink for Mebbeth](/quest/pst/learntheart)~~
-    **GOOD**
-  - ~~[Deliver ink to Mebbeth](/quest/pst/learntheart)~~ **GOOD**
+    **GOOD as of 12/2019**
+  - ~~[Deliver ink to Mebbeth](/quest/pst/learntheart)~~ **GOOD as of 12/2019**
 
 Area Playability Index(tm): A+ , As comforting as the taste of a spicy baked cranium ratsie 
 
@@ -135,9 +136,9 @@ Quests:
 
   - ~~[Retrieve Porphiron's necklace](/quest/pst/helpporphiron)~~ **GOOD**
   - ~~[Get rid of Nestor for Arlo, the Flophouse
-    Slumlord](/quest/pst/helparlo)~~ **GOOD**
+    Slumlord](/quest/pst/helparlo)~~ **GOOD as of 12/2019**
   - ~~[Find Nestor's fork](/quest/pst/verily_shall_i_scour_the_length_and_breadth_of_the_multiverse_for_this_unique_artefact_of_silverware_and_deliver_it_unmolested_to_its_rightful_and_proper_custodian_for_i_am_a_beacon_of_good_and_virtue)~~
-    **GOOD**
+    **GOOD as of 12/2019**
   - ~~[Deliver box to Ku'atraa](/quest/pst/dontopenthebox)~~ **GOOD**
 
 Area Playability Index: B- , Still a darn sight better than taking a
@@ -184,10 +185,10 @@ Quests:
   - ~~[Learn the ways of the Art from Mebbeth](/quest/pst/learntheart)~~
     **GOOD**
   - ~~[Find the herbs that Mebbeth needs](/quest/pst/learntheart)~~
-    **GOOD**
-  - ~~[Get Mebbeth's wash from Giscorl](/quest/pst/learntheart)~~ **GOOD**
+    **GOOD as of 12/2019**
+  - ~~[Get Mebbeth's wash from Giscorl](/quest/pst/learntheart)~~ **GOOD as of 12/2019**
   - ~~[Get ink for Mebbeth from Kossah-Jai](/quest/pst/learntheart)~~
-    **GOOD**
+    **GOOD as of 12/2019**
 
 Area Playability Index(tm): B , Like finding a lim lim hair your
 delicious chocolate quasit... but you pluck it off and enjoy it
@@ -211,14 +212,14 @@ Area Notes:
 Quests:
 
   - ~~[Recover Ku'u Yin's number from Radine](/quest/pst/helpkuuyin)~~
-    **GOOD**
+    **GOOD as of 12/2019**
   - ~~[Get Quint's poison charm from the body of
-    Gris](/quest/pst/helpquint)~~ **GOOD**
-  - [Find and return Uhir's 'lucky knife'](/quest/pst/helpuhir) **GOOD**
+    Gris](/quest/pst/helpquint)~~ **GOOD as of 12/2019**
+  - [Find and return Uhir's 'lucky knife'](/quest/pst/helpuhir) **GOOD as of 12/2019**
   - **[Get bronze sphere for Pharod](/quest/pst/findbronzesphere)**
-    **GOOD**
+    **GOOD as of 12/2019**
   - **[Find the site where Annah found your
-    body](/quest/pst/alleyoflingeringsighs)** **GOOD**
+    body](/quest/pst/alleyoflingeringsighs)** **GOOD as of 12/2019**
 
 Area Playability Index(tm): A- , Like the slightly uncomfortable feeling
 of knowing something that you require is lodged in your intestinal tract
@@ -231,10 +232,12 @@ Embraced
 
 Area Notes:
 
+
+
 Quests:
 
-  - [Find the Decanter of Endless Water](/quest/pst/decanterofendlesswater) **GOOD**
-  - [Kill the vargouilles to prevent the corpse of Chad from becoming a vargouille himself](/quest/pst/helpchad) **GOOD**
+  - [Find the Decanter of Endless Water](/quest/pst/decanterofendlesswater) **GOOD as of 12/2019**
+  - [Kill the vargouilles to prevent the corpse of Chad from becoming a vargouille himself](/quest/pst/helpchad) **GOOD as of 12/2019**
 
 ## Dead Nations
 
@@ -245,12 +248,12 @@ Area Notes:
 Quests:
 
   - [Seek out and slay any cranium rats in the Dead
-    Nations](/quest/pst/helphargrimm) **GOOD**
+    Nations](/quest/pst/helphargrimm) **GOOD as of 12/2019**
   - [Give Hargrimm a reason to remove Soego from the Dead
-    Nations](/quest/pst/helphargrimm) **GOOD** One
+    Nations](/quest/pst/helphargrimm) **GOOD as of 12/2019** One
     of the ways to reach the drowned nations
   - ~~[Find the Nameless Zombie her
-    name](/quest/pst/helpnamelesszombie)~~ **GOOD**
+    name](/quest/pst/helpnamelesszombie)~~ **GOOD as of 12/2019**
 
 ## Warrens of Thought
 
@@ -297,7 +300,7 @@ Area Notes:
 Quests:
 
   - **[Find key and sneak out of
-    Tenement](/quest/pst/alleyoflingeringsighs)** **GOOD**
+    Tenement](/quest/pst/alleyoflingeringsighs)** **GOOD as of 12/2019**
 
 ## Alley of Lingering Sighs
 
@@ -308,9 +311,9 @@ Area Notes:
 Quests:
 
   - **[Get rid of dabus in the Alley of Lingering
-    Sighs](/quest/pst/alleyoflingeringsighs)** **GOOD**
+    Sighs](/quest/pst/alleyoflingeringsighs)** **GOOD as of 12/2019**
   - **[Undo the repairs the dabus made to the
-    Alley](/quest/pst/alleyoflingeringsighs)** **GOOD**
+    Alley](/quest/pst/alleyoflingeringsighs)** **GOOD as of 12/2019**
 
 ## Lower Ward
 
