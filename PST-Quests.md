@@ -1,8 +1,3 @@
-See Also:
-
-  - [Torment General Bugs](pst_bugs)
-  - [Torment Spells Checklist](pst_spells)
-
 # Torment Quest Overview
 
 This page is based on the overview of areas and quests at <http://shrines.rpgclassics.com/pc/planescape/quests.shtml> and is used to note their status regarding completeability, they do not represent all of the things you can do in the game, but all of the things required to complete the game are on this list. If there are any false positives on this list, please report them on the bug tracker!
@@ -59,7 +54,7 @@ Quests:
     Emoric](/quest/pst/helpseretheskeptic)~~ - **GOOD as of 12/2019**
   - ~~[Find Soego for Emoric](/quest/pst/findsoego)~~ **GOOD as of 12/2019**
   - ~~[Go to cathedral located at the center of the
-    Hive](/quest/pst/cathedralofaoskar)~~ **GOOD**
+    Hive](/quest/pst/cathedralofaoskar)~~ **GOOD as of 12/2019**
     (AR3006D)
 
 Area Playability Index(tm): A- , Like a basket of delicious prime
@@ -150,20 +145,19 @@ Area Notes:
 
 Quests:
 
-  - [Talk to Mar about the box](/quest/pst/dontopenthebox) **GOOD**
-    
+  - [Talk to Mar about the box](/quest/pst/dontopenthebox) **GOOD as of 12/2019**  
   - [Rotten William wants Krystall dead](/quest/pst/resolvegangwar)
     **GOOD**
   - [Rotten William wants Blackrose dead](/quest/pst/resolvegangwar)
     **GOOD**
   - [Krystall wants Rotten William dead](/quest/pst/resolvegangwar)
-    **GOOD**
-  - [Krystall wants Blackrose dead](/quest/pst/resolvegangwar) **GOOD**
+    **GOOD as of 12/2019**
+  - [Krystall wants Blackrose dead](/quest/pst/resolvegangwar) **GOOD as of 12/2019**
   - [Blackrose wants Krystall dead](/quest/pst/resolvegangwar) **GOOD**
   - [Blackrose wants Rotten William dead](/quest/pst/resolvegangwar)
     **GOOD**
   - [Rauk needs you to fetch three rings from his
-    tent](/quest/pst/helprauk) **GOOD**
+    tent](/quest/pst/helprauk) **GOOD as of 12/2019**
 
 Area Playability Index(tm): C , Like knowing the Lady of Pain is *watching*... even when you pick your nose...
 
@@ -181,7 +175,7 @@ Quests:
   - ~~[Find out where Pharod's bodies are coming from for the man in
     Rapgpicker's Square](/quest/pst/helpsharegrave)~~ **GOOD**
   - ~~[Find a spell ruby for Jarym](/quest/pst/helpjarym)~~ **GOOD**
-  - ~~[Find Amarysse for Nodd](/quest/pst/findamarysse)~~ **GOOD**
+  - ~~[Find Amarysse for Nodd](/quest/pst/findamarysse)~~ **GOOD as of 12/2019**
   - ~~[Learn the ways of the Art from Mebbeth](/quest/pst/learntheart)~~
     **GOOD as of 12/2019**
   - ~~[Find the herbs that Mebbeth needs](/quest/pst/learntheart)~~
