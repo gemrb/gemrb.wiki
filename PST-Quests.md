@@ -310,38 +310,50 @@ AR0500:Outside - AR0501:Siege Tower - AR0504:Market - AR0505:Pawn Shop -
 AR0506:Hamrys' Coffin Emporium - AR0509:Print Shop - AR0510:Warehouse -
 AR0507:Resting Area - AR0508:Lothar's Lair
 
-Area Notes:
-  - coaxmetal's animation type is.... unique, not quite supported
-    (hardcoded in the original)
-  - Talking to the Githyanki Yi'minn, agreeing and letting them kill you
-    is a nice test of mime stances
-
-Quests:
-  - **[Find a skull of great value](/quest/pst/helpmorte)** **GOOD** In order to retrieve Morte and learn of Ravel
+Game Path Quests:
   - **[Find the night hag Ravel Puzzlewell](/quest/pst/findravel)**
-    **RETEST**
+
+Retrieve Morte from Lothar:
+  - **Find a skull of great value** It is possible to do this quest but it doesn't quite happen the same as in the original
+
+Jobs for Giltspur:
   - ~~[Take a handbill to Scofflaw Penn at the Print Shop to be
-    printed](/quest/pst/helpgiltspur)~~ **GOOD**
+    printed](/quest/pst/helpgiltspur)~~ **GOOD as of 12/2019**
   - ~~[Take a message to Keldor of Durian at the
-    foundry](/quest/pst/helpgiltspur)~~ **GOOD**
+    foundry](/quest/pst/helpgiltspur)~~ **GOOD as of 12/2019**
   - ~~[Take the handbill to Barkus at the Smoldering
-    Corpse](/quest/pst/helpgiltspur)~~ **GOOD**
+    Corpse](/quest/pst/helpgiltspur)~~ **GOOD as of 12/2019**
+
+Free Trist and take down Byron Pikit:
+  - ~~[Find Trist's loan documents](/quest/pst/cest_triste)~~ **GOOD as of 12/2019**
+  - ~~[Get evidence that Byron Pikit is a
+    criminal](/quest/pst/cest_triste)~~ **GOOD as of 12/2019**
+
+Quests started elsewhere:
+
   - ~~[Kill Grosuk the abishai for
     Sebastion](/quest/pst/helpsebastion)~~ **GOOD**
-  - ~~[Karina needs a friend](/quest/pst/helpkarina)~~ **GOOD**
-  - [Warn the githzerai about the githyanki raid on their
-    fortress](/quest/pst/helpgithzerai) **RETEST**
   - ~~[Release Dimtree from his zombie
     condition](/quest/pst/helpdimtree)~~ **GOOD**
+
+Local Quests:
+
+  - ~~[Karina needs a friend](/quest/pst/helpkarina)~~ **GOOD as of 12/2019**
+
+  - [Warn the githzerai about the githyanki raid on their
+    fortress](/quest/pst/helpgithzerai) **RETEST**
+
+
   - ~~[Get the tomb plans from the warehouse](/quest/pst/helphamrys)~~
-    **GOOD**
-  - ~~[Find Trist's loan documents](/quest/pst/cest_triste)~~ **GOOD**
-  - ~~[Get evidence that Byron Pikit is a
-    criminal](/quest/pst/cest_triste)~~ **GOOD**
+    There is some goofiness going on with this quest and I think it is the same in the original game. You must have talked to Sere in the gathering dust bar right at the start of the game and asked about Hamrys, but not every response seems to open up this path
+
+Grimoire:
   - [Sell a companion into
     slavery](/quest/pst/helpgrimoireofpestilentthought) **RETEST**
   - [Kill a companion for an additional
     power](/quest/pst/helpgrimoireofpestilentthought) **RETEST**
+
+Anarchists:
   - [Join the Anarchists](/quest/pst/joinanarchists) **RETEST**
   - [Kill Officer Vorten](/quest/pst/killvorten) **RETEST**
 
@@ -350,11 +362,11 @@ Quests:
 AR0502:Main Forge - AR0503:Godsman Hall - AR0511:Upstairs Office -
 AR0512:Secret Project - AR3017:Dream Builder
 
-  - [Join the Godsmen](/quest/pst/joingodsmen) **GOOD**
-  - [Forge an item](/quest/pst/joingodsmen) **GOOD**
+  - [Join the Godsmen](/quest/pst/joingodsmen) **GOOD as of 12/2019**
+  - [Forge an item](/quest/pst/joingodsmen) **GOOD as of 12/2019**
   - [Solve the murder of Avildon the smith](/quest/pst/joingodsmen)
-    **GOOD**
-  - [Prevent Sandoz from killing himself](/quest/pst/joingodsmen) **GOOD**
+    **GOOD as of 12/2019**
+  - [Prevent Sandoz from killing himself](/quest/pst/joingodsmen) #539
   - [Help complete the Dreambuilder in the Great
     Foundry](/quest/pst/dreambuilder) **GOOD**
   - [Fetch a vial of skin and blood](/quest/pst/dreambuilder) **GOOD**
