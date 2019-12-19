@@ -329,12 +329,6 @@ Free Trist and take down Byron Pikit:
   - ~~[Get evidence that Byron Pikit is a
     criminal](/quest/pst/cest_triste)~~ **GOOD as of 12/2019**
 
-Quests started elsewhere:
-
-  - ~~[Kill Grosuk the abishai for
-    Sebastion](/quest/pst/helpsebastion)~~ **GOOD**
-  - ~~[Release Dimtree from his zombie
-    condition](/quest/pst/helpdimtree)~~ **GOOD**
 
 Local Quests:
 
@@ -343,6 +337,12 @@ Local Quests:
   - [Warn the githzerai about the githyanki raid on their
     fortress](/quest/pst/helpgithzerai) **RETEST**
 
+  - ~~[Kill Grosuk the abishai for
+    Sebastion](/quest/pst/helpsebastion)~~ **GOOD as of 12/2019**
+  - ~~[Release Dimtree from his zombie
+    condition](/quest/pst/helpdimtree)~~ **GOOD as of 12/2019**
+
+External Quests:
 
   - ~~[Get the tomb plans from the warehouse](/quest/pst/helphamrys)~~
     There is some goofiness going on with this quest and I think it is the same in the original game. You must have talked to Sere in the gathering dust bar right at the start of the game and asked about Hamrys, but not every response seems to open up this path
