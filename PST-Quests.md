@@ -345,7 +345,7 @@ Local Quests:
 External Quests:
 
   - ~~[Get the tomb plans from the warehouse](/quest/pst/helphamrys)~~
-    There is some goofiness going on with this quest and I think it is the same in the original game. You must have talked to Sere in the gathering dust bar right at the start of the game and asked about Hamrys, but not every response seems to open up this path
+    There is some goofiness going on with this quest and I think it is the same in the original game. You must have talked to Sere in the gathering dust bar right at the start of the game and asked about Hamrys, but not every response seems to open up this path. This is mentioned in the fixpack readme in this fixpack http://readme.spellholdstudios.net/PSTFixpack_Readme.html 
 
 Grimoire:
   - [Sell a companion into
@@ -372,10 +372,10 @@ Dreambuilder:
 
   - [Help complete the Dreambuilder in the Great
     Foundry](/quest/pst/dreambuilder) **GOOD**
-  - [Fetch a vial of skin and blood](/quest/pst/dreambuilder) **GOOD**
+  - [Fetch a vial of skin and blood](/quest/pst/dreambuilder) **GOOD as of 12/2019**
   - [Fetch a birdcage festooned with
-    razorblades](/quest/pst/dreambuilder) **GOOD**
-  - [Bring a coffin pillow to Xander](/quest/pst/dreambuilder) **GOOD**
+    razorblades](/quest/pst/dreambuilder) **GOOD as of 12/2019**
+  - [Bring a coffin pillow to Xander](/quest/pst/dreambuilder) **GOOD as of 12/2019** The dreambuilder cutscene is not perfect because of some missing effects, but it doesn't break down
 
 Anarchists:
 
@@ -400,16 +400,16 @@ Local Quests:
   - ~~[Find Aelwyn for Nemelle](/quest/pst/helpnemelle)~~ **GOOD as of 12/2019**
   - ~~[Retrieve Malmaner's costumes from
     Goncalves](/quest/pst/helpmalmaner)~~ **GOOD as of 12/2019**
-  - ~~[Split Pestle and Kilnn](/quest/pst/helppestleandkilnn)~~ **GOOD as of 12/2019**
+  - ~~[Split Pestle and Kilnn](/quest/pst/helppestleandkilnn)~~ **GOOD as of 12/2019** A minor GFX issue, he is missing his colour cycle fx for some reason, probably a more generic problem
 
 Sensates:
 
   - ~~[Return Mertwyn's head to his body](/quest/pst/findmertwynshead)~~
-    **GOOD**
+    **GOOD as of 12/2019**
   - [Rebuke Qui-Sai's arguments for training as a thief rather than a
-    warrior](/quest/pst/trainwithquisai)**GOOD**
+    warrior](/quest/pst/trainwithquisai)**GOOD as of 12/2019**
   - [Rebuke Qui-Sai's arguments for training as a mage rather than a
-    warrior](/quest/pst/trainwithquisai)**GOOD**
+    warrior](/quest/pst/trainwithquisai)**GOOD as of 12/2019** Are these actually given quests though or just entries in the walkthrough?
   - [Obtain permission for Iannis to use Deionarra's sensory
     stone](/quest/pst/helpiannis) **GOOD as of 12/2019**
 
@@ -419,7 +419,7 @@ Slaking:
     Brothel](/quest/pst/findyourpreviousself) **GOOD as of 12/2019**
   - [Spice up Juliette's love
     life](/quest/pst/help_juliette_in_her_lifelong_dream_to_be_a_character_in_eastenders)
-    **GOOD**
+    **GOOD as of 12/2019**
   - [Find and return Vivian's 'personal scent'](/quest/pst/helpvivian)
     **GOOD as of 12/2019**
   - [Find and return Marissa's Crimson Veil](/quest/pst/helpmarissa)
