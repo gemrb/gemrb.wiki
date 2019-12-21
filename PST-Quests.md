@@ -17,7 +17,7 @@ Area Notes:
 Quests:
 
   - **[Find "Pharod"](/quest/pst/findpharod)** **GOOD as of 12/2019**
-  - **[Find your missing journal](/quest/pst/findjournal)** **GOOD**
+  - **[Find your missing journal](/quest/pst/findjournal)** **GOOD as of 12/2019**
   - ~~[Fetch Embalming Fluid and Needle for
     Ei-Vene](/quest/pst/eivene)~~ - **GOOD as of 12/2019**
   - [Fetch Embalming Key for Vaxis](/quest/pst/vaxis_key) **GOOD as of 12/2019**
@@ -335,7 +335,7 @@ Local Quests:
   - ~~[Karina needs a friend](/quest/pst/helpkarina)~~ **GOOD as of 12/2019**
 
   - [Warn the githzerai about the githyanki raid on their
-    fortress](/quest/pst/helpgithzerai) **RETEST**
+    fortress](/quest/pst/helpgithzerai) **cutscene problem with 0500cut2.bcs**
 
   - ~~[Kill Grosuk the abishai for
     Sebastion](/quest/pst/helpsebastion)~~ **GOOD as of 12/2019**
@@ -349,9 +349,9 @@ External Quests:
 
 Grimoire:
   - [Sell a companion into
-    slavery](/quest/pst/helpgrimoireofpestilentthought) **RETEST**
+    slavery](/quest/pst/helpgrimoireofpestilentthought) **GOOD as of 12/2019**
   - [Kill a companion for an additional
-    power](/quest/pst/helpgrimoireofpestilentthought) **RETEST**
+    power](/quest/pst/helpgrimoireofpestilentthought) **Not able get grimoire to acknowledge me murdering companions**
 
 Anarchists:
   - [Join the Anarchists](/quest/pst/joinanarchists) **RETEST**
@@ -367,17 +367,23 @@ AR0512:Secret Project - AR3017:Dream Builder
   - [Solve the murder of Avildon the smith](/quest/pst/joingodsmen)
     **GOOD as of 12/2019**
   - [Prevent Sandoz from killing himself](/quest/pst/joingodsmen) #539
+
+Dreambuilder:
+
   - [Help complete the Dreambuilder in the Great
     Foundry](/quest/pst/dreambuilder) **GOOD**
   - [Fetch a vial of skin and blood](/quest/pst/dreambuilder) **GOOD**
   - [Fetch a birdcage festooned with
     razorblades](/quest/pst/dreambuilder) **GOOD**
   - [Bring a coffin pillow to Xander](/quest/pst/dreambuilder) **GOOD**
+
+Anarchists:
+
   - [Sabotage the Godsmen's machine for
-    Bedai-Lihn](/quest/pst/sabotageweapon) **RETEST**
-  - [Kill Sandoz, the Godsman factotum](/quest/pst/killsandoz) **RETEST**
+    Bedai-Lihn](/quest/pst/sabotageweapon) **GOOD as of 12/2019**
+  - [Kill Sandoz, the Godsman factotum](/quest/pst/killsandoz) **GOOD as of 12/2019**
   - [Smuggle Bedai-Lihn from the Foundry](/quest/pst/helpbedailihn)
-    **RETEST**
+    **GOOD as of 12/2019**
 
 ## Clerk's Ward
 
@@ -389,41 +395,49 @@ AR2000: Undersigil
 
 Area Notes:
 
-Quests:
+Local Quests:
 
-  - ~~[Find Aelwyn for Nemelle](/quest/pst/helpnemelle)~~ **GOOD**
+  - ~~[Find Aelwyn for Nemelle](/quest/pst/helpnemelle)~~ **GOOD as of 12/2019**
   - ~~[Retrieve Malmaner's costumes from
-    Goncalves](/quest/pst/helpmalmaner)~~ **GOOD**
-  - ~~[Split Pestle and Kilnn](/quest/pst/helppestleandkilnn)~~ **GOOD**
+    Goncalves](/quest/pst/helpmalmaner)~~ **GOOD as of 12/2019**
+  - ~~[Split Pestle and Kilnn](/quest/pst/helppestleandkilnn)~~ **GOOD as of 12/2019**
+
+Sensates:
+
   - ~~[Return Mertwyn's head to his body](/quest/pst/findmertwynshead)~~
     **GOOD**
   - [Rebuke Qui-Sai's arguments for training as a thief rather than a
     warrior](/quest/pst/trainwithquisai)**GOOD**
   - [Rebuke Qui-Sai's arguments for training as a mage rather than a
     warrior](/quest/pst/trainwithquisai)**GOOD**
+  - [Obtain permission for Iannis to use Deionarra's sensory
+    stone](/quest/pst/helpiannis) **GOOD as of 12/2019**
+
+Slaking:
+
   - [Speak to the ten students in the
-    Brothel](/quest/pst/findyourpreviousself) **GOOD**
+    Brothel](/quest/pst/findyourpreviousself) **GOOD as of 12/2019**
   - [Spice up Juliette's love
     life](/quest/pst/help_juliette_in_her_lifelong_dream_to_be_a_character_in_eastenders)
     **GOOD**
   - [Find and return Vivian's 'personal scent'](/quest/pst/helpvivian)
-    **GOOD**
+    **GOOD as of 12/2019**
   - [Find and return Marissa's Crimson Veil](/quest/pst/helpmarissa)
-    **GOOD**
-  - [Obtain permission for Iannis to use Deionarra's sensory
-    stone](/quest/pst/helpiannis) **RETEST**
+    **GOOD as of 12/2019**
+
+Updated my journal:
 
   - **[Learn the language of the dodecahedron puzzle
-    box](/quest/pst/learn_udonese_in_less_than_30_days) GOOD** In order to get your legacy
-  - [Find and return Finam's research journal](/quest/pst/learn_udonese_in_less_than_30_days)**GOOD**
+    box](/quest/pst/learn_udonese_in_less_than_30_days) **GOOD as of 12/2019** In order to get your legacy
+  - [Find and return Finam's research journal](/quest/pst/learn_udonese_in_less_than_30_days)**GOOD as of 12/2019**
   - **[Deliver your receipt to the Great
-    Foundry](/quest/pst/claimyourlegacy)** In order to find the portal **GOOD**
-  - **[Find a way to erase Merriman's memory](/quest/pst/helpmerrimanforget) In order to help Dolora **GOOD**
-  - **[Return to Dolora the 'keys to her heart'](/quest/pst/helpdolora) GOOD** In order to help Ecco
-  - **[Help Ecco regain the ability to speak](/quest/pst/helpecco) GOOD** In order to learn the truth of Kessai-Serris
+    Foundry](/quest/pst/claimyourlegacy)** In order to find the portal **GOOD as of 12/2019**
+  - **[Find a way to erase Merriman's memory](/quest/pst/helpmerrimanforget) In order to help Dolora **GOOD as of 12/2019**
+  - **[Return to Dolora the 'keys to her heart'](/quest/pst/helpdolora) **GOOD as of 12/2019** In order to help Ecco
+  - **[Help Ecco regain the ability to speak](/quest/pst/helpecco) **GOOD as of 12/2019** In order to learn the truth of Kessai-Serris
   - **[Prove to Kessai-Serris that she's Ravel's
-    daughter](/quest/pst/findthetruthofkessaiserris) GOOD** In order to get the portal key
-  - **[Find the portal key to Ravel's maze](/quest/pst/findravel)  GOOD** 
+    daughter](/quest/pst/findthetruthofkessaiserris) **GOOD as of 12/2019** In order to get the portal key
+  - **[Find the portal key to Ravel's maze](/quest/pst/findravel)  **GOOD as of 12/2019** 
 
 ## Ravel's Maze
 
