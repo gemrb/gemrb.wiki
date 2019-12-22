@@ -354,8 +354,8 @@ Grimoire:
     power](/quest/pst/helpgrimoireofpestilentthought) **Not able get grimoire to acknowledge me murdering companions**
 
 Anarchists:
-  - [Join the Anarchists](/quest/pst/joinanarchists) **RETEST**
-  - [Kill Officer Vorten](/quest/pst/killvorten) **RETEST**
+  - [Join the Anarchists](/quest/pst/joinanarchists) **GOOD as of 12/2019**
+  - [Kill Officer Vorten](/quest/pst/killvorten) **GOOD as of 12/2019**
 
 ## Godsmen Foundry
 
@@ -371,7 +371,7 @@ AR0512:Secret Project - AR3017:Dream Builder
 Dreambuilder:
 
   - [Help complete the Dreambuilder in the Great
-    Foundry](/quest/pst/dreambuilder) **GOOD**
+    Foundry](/quest/pst/dreambuilder) **GOOD as of 12/2019**
   - [Fetch a vial of skin and blood](/quest/pst/dreambuilder) **GOOD as of 12/2019**
   - [Fetch a birdcage festooned with
     razorblades](/quest/pst/dreambuilder) **GOOD as of 12/2019**
