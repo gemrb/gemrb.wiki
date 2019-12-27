@@ -10,10 +10,9 @@ Last up- or downdated 070429 (wayback-machined from a dead http://user.tninet.se
 
 This file contains unofficial addenda and errata to Dan Simpson's excellent walkthroughs for various Infinity Engine games. Moreover, it lists bugs for a couple of those games that, to my knowledge, never went into any official or unofficial patch. Contents include an opening rant and misc. stuff on Baldur's Gate (notes and deities), Tales of the Sword Coast (notes), Baldur's Gate II & Throne of Bhaal (notes and typos and bugs), Icewind Dale (notes), Heart of Winter (notes), Trials of the Luremaster (notes), and Planescape: Torment (notes and bugs). Why no Icewind Dale II stuff? Because Dan Simpson never did a walkthrough for it.
 
-- [bg1](baldurs-gate)
+- [bg1](#baldurs-gate)
 - [bg1 totsc](#tales-of-the-sword-coast)
-- [bg2 soa](#shadows-of-amn)
-- [bg2 tob](#baldurs-gate-ii--throne-of-bhaal)
+- [bg2](#baldurs-gate-ii--throne-of-bhaal)
 - [iwd](#icewind-dale)
 - [iwd how](#heart-of-winter)
 - [iwd totlm](#tales-of-the-luremaster)
