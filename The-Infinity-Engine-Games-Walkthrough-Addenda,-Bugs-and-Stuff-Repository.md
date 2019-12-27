@@ -15,7 +15,7 @@ This file contains unofficial addenda and errata to Dan Simpson's excellent walk
 - [bg2](#baldurs-gate-ii--throne-of-bhaal)
 - [iwd](#icewind-dale)
 - [iwd how](#heart-of-winter)
-- [iwd totlm](#tales-of-the-luremaster)
+- [iwd totlm](#trials-of-the-luremaster)
 - [pst](#planescape-torment)
 
 ----------------------------------------------------------------------
