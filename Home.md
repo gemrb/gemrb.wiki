@@ -7,6 +7,6 @@ Contents:
 - [Old GSOC ideas](https://github.com/gemrb/gemrb/wiki/Old-GSOC-ideas)
 - [Networking planning](https://github.com/gemrb/gemrb/wiki/Networking-planning)
 - [Old 3rd party Launcher](https://github.com/gemrb/gemrb/wiki/Old-3rd-party-Launcher)
-
+- [The Infinity Engine Games Walkthrough Addenda, Bugs and Stuff Repository](https://github.com/gemrb/gemrb/wiki/The-Infinity-Engine-Games-Walkthrough-Addenda,-Bugs-and-Stuff-Repository)
 
 
