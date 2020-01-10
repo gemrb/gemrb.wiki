@@ -6,7 +6,7 @@ This is just a short list of what we were lacking and/or a source of pain:
 * There was little common functionality between any of our `Controls` resulting in a lot of duplicate code and difficulty keeping changes synchronized. This pain was compounded since we then needed to duplicate GUIScript functions to handle basically the same functions for different controls.
 * we had no good way of writing a proper text editing system
 * There was no real window management in place. Drawing effectively took place directly to the screen rather than to a window. This is another problem that was multiplied when you had to go though extra pain to figure out the proper coordinates for drawing. This also made implementing things like the PST movable window a messy hack that only worked if limited to drawing over the game area.
-* There was no robust input event handling. The event manager had to inspect lots of internal state to select which control got the event.
+* There was no robust input event handling. The event manager had to inspect lots of internal state to select which control got the event. Often this lead to certain events (mouse wheel) being delivered to controls nowhere near the mouse.
 * The rendering backend and APIs were entirely geared towards software rendering. This made it extremely difficult to build a proper OpenGL or SDL2 backend and performance is quite lousy on mobile or lower end systems.
 * Our touch input was nothing but a layer of hacks turning touches into mouse events and direct function calls on controls.
 * Lots of state update was being handled directly in the `Draw` functions so we always had to draw certain things even if they didn't need it. More importantly it is a confusing way to do state updates.
