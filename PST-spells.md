@@ -1,6 +1,6 @@
 This is a mirror of the list of spells on the iesdp, put here purely so that test comments can be added. Successfully working spells get removed from the list.
 
-A save game with a fully hacked mage character: http://pastelink.me/dl/d173ef
+A save game with a fully hacked mage character: https://github.com/gemrb/gemrb/files/4068701/000000252-PST.A.Mage.and.a.Dungeon.zip
 
 ## Mage 1## 
   * OK? SPWI108 Pacify cast fx is a bit delayed (7 in the data; normal)?
