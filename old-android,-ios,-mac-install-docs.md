@@ -189,7 +189,8 @@ for it)
   - [Cocoa Application Wrapper](/cocoa) with special iOS features.
   - load games/config/saves via iTunes.
 
-![](/install/ios-gem-cfg.png)![](/install/ios-overhead-icons.png)![](/install/ios-kboard.png)
+![ios sim](https://github.com/gemrb/gemrb.github.io/blob/master//assets/img/screenshots/ios_simulator_nov_19_2011_7.55.00_pm.png)
+![ios kb](https://github.com/gemrb/gemrb.github.io/blob/master//assets/img/screenshots/ios-kboard.png)
 
 ## Known bugs
 
