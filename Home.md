@@ -1,7 +1,7 @@
 Welcome to the gemrb wiki! It serves mostly as an archive for pages not migrated from the previous wiki to the new website.
 
-[Subviews Origins and Summary of Changes](https://github.com/gemrb/gemrb/wiki/Subviews---Origins-and-Summary-of-Changes)
-[Media clipping](Media-clipping.md)
+- [Subviews Origins and Summary of Changes](https://github.com/gemrb/gemrb/wiki/Subviews---Origins-and-Summary-of-Changes)
+- [Media clipping](https://github.com/gemrb/gemrb/wiki/Media-clipping)
 
 Archived contents:
 - [PST spells](https://github.com/gemrb/gemrb/wiki/PST-spells)
