@@ -17,4 +17,9 @@ was removed due to a lack of outside sources and a lack of notability.
   - [**GemRB Is Still Advancing As An Open Infinity
     Engine**](http://www.phoronix.com/scan.php?page=news_item&px=MTI1Mzg)
   - <http://www.spazioandroid.com/2013/05/24/gemrb-lemulatore-per-android-dei-vecchi-gdr-del-pc/>
+  - https://www.pcworld.com/article/239338/how_to_play_infinity_engine_rpgs_on_your_windows_7_pc.html
+  - gamingonlinux writes news when we release: https://www.gamingonlinux.com/2017/11/open-source-game-engine-gemrb-for-biowares-infinity-engine-games-updated 0.8.5, then one for .6
+  - 
 
+After reinstation, convert text to link here as well:
+https://en.wikipedia.org/wiki/List_of_game_engine_recreations
