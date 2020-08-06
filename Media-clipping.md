@@ -1,3 +1,5 @@
+TODO: reopen it after 0.8.7 / 20 years, since that will hopefully generate a lot of press.
+
 Here's a rough list of media mentions. It will be useful in case we ever want
 our English Wikipedia page back (still exists in other languagess), since it
 was removed due to a lack of outside sources and a lack of notability.
