@@ -1,9 +1,11 @@
-TODO: reopen it after 0.8.7 / 20 years, since that will hopefully generate a lot of press.
-
 Here's a rough list of media mentions. It will be useful in case we ever want
 our English Wikipedia page back (still exists in other languagess), since it
 was removed due to a lack of outside sources and a lack of notability.
 
+0.8.7 / 20 years:
+  - https://www.gamingonlinux.com/2020/08/baldurs-gate-engine-remake-gemrb-celebrates-20-years-with-a-new-release
+
+Older:
   - bunch of videos on youtube (see [videos](video_list) for a playlist)
   - bunch of mentions on FreeGamer
   - **http://www.gamebanshee.com/news/106895-the-infinity-engine-goes-open-source-and-cross-platform-sorta.html**
