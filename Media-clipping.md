@@ -4,6 +4,9 @@ was removed due to a lack of outside sources and a lack of notability.
 
 0.8.7 / 20 years:
   - https://www.gamingonlinux.com/2020/08/baldurs-gate-engine-remake-gemrb-celebrates-20-years-with-a-new-release
+    - http://www.tuxmachines.org/node/141297
+  - https://www.abclinuxu.cz/zpravicky/projekt-gemrb-slavi-20-let.-vydana-verze-0.8.7
+  - https://news.ycombinator.com/item?id=24258780
 
 Older:
   - bunch of videos on youtube (see [videos](video_list) for a playlist)
