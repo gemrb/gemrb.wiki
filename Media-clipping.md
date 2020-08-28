@@ -7,6 +7,7 @@ was removed due to a lack of outside sources and a lack of notability.
     - http://www.tuxmachines.org/node/141297
   - https://www.abclinuxu.cz/zpravicky/projekt-gemrb-slavi-20-let.-vydana-verze-0.8.7
   - https://news.ycombinator.com/item?id=24258780
+  - http://www.diglog.com/story/1020343.html
 
 Older:
   - bunch of videos on youtube (see [videos](video_list) for a playlist)
