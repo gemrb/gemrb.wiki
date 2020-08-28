@@ -1,6 +1,7 @@
 Here's a rough list of media mentions. It will be useful in case we ever want
 our English Wikipedia page back (still exists in other languagess), since it
 was removed due to a lack of outside sources and a lack of notability.
+https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/GemRB
 
 0.8.7 / 20 years:
   - https://www.gamingonlinux.com/2020/08/baldurs-gate-engine-remake-gemrb-celebrates-20-years-with-a-new-release
@@ -8,6 +9,10 @@ was removed due to a lack of outside sources and a lack of notability.
   - https://www.abclinuxu.cz/zpravicky/projekt-gemrb-slavi-20-let.-vydana-verze-0.8.7
   - https://news.ycombinator.com/item?id=24258780
   - http://www.diglog.com/story/1020343.html
+  - https://www.mac-emu.net/spip.php?article2330
+
+Felczak, Mateusz (2016). "Justice and Violence: the Study of Gameplay in the Infinite Engine cRPGs".:
+http://gamephilosophy.org/wp-content/uploads/confmanuscripts/pcg2016/Mateuz-Felcza-2016-Justice-and-Violence-the-Study-of-Gameplay-in-the-Infinite-Engine-cRPGs.pdf
 
 Older:
   - bunch of videos on youtube (see [videos](video_list) for a playlist)
@@ -31,3 +36,5 @@ Older:
 
 After reinstation, convert text to link here as well:
 https://en.wikipedia.org/wiki/List_of_game_engine_recreations
+and remove here:
+https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Applied_arts_and_sciences/Computer_science,_computing,_and_Internet
