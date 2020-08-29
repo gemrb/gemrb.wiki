@@ -13,6 +13,7 @@ https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/GemRB
 
 Felczak, Mateusz (2016). "Justice and Violence: the Study of Gameplay in the Infinite Engine cRPGs".:
 http://gamephilosophy.org/wp-content/uploads/confmanuscripts/pcg2016/Mateuz-Felcza-2016-Justice-and-Violence-the-Study-of-Gameplay-in-the-Infinite-Engine-cRPGs.pdf
+Google scholar has some other academic citations.
 
 Older:
   - bunch of videos on youtube (see [videos](video_list) for a playlist)
@@ -30,7 +31,7 @@ Older:
   - [**GemRB Is Still Advancing As An Open Infinity
     Engine**](http://www.phoronix.com/scan.php?page=news_item&px=MTI1Mzg)
   - <http://www.spazioandroid.com/2013/05/24/gemrb-lemulatore-per-android-dei-vecchi-gdr-del-pc/>
-  - https://www.pcworld.com/article/239338/how_to_play_infinity_engine_rpgs_on_your_windows_7_pc.html
+  - **https://www.pcworld.com/article/239338/how_to_play_infinity_engine_rpgs_on_your_windows_7_pc.html**
   - gamingonlinux writes news when we release: https://www.gamingonlinux.com/2017/11/open-source-game-engine-gemrb-for-biowares-infinity-engine-games-updated 0.8.5, then one for .6
   - 
 
