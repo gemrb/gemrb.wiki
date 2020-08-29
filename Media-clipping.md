@@ -42,8 +42,7 @@ https://en.wikipedia.org/wiki/Wikipedia:Requested_articles/Applied_arts_and_scie
 
 
 ------------------------
-
-{{subst:AFC submission/draftnew}}
+{{AFC submission|t||ts=20200829185037|u=WanderingQuill|ns=118|demo=}}
 
 <!-- 
 TODO if accepted:
@@ -101,6 +100,8 @@ The engine supports the eight original major versions of the Infinity Engine<ref
 
 Support for the later ''Enhanced editions'' remakes is only partial and those releases cannot be used yet with the engine.<ref>{{Cite web|last=|first=|date=|title=Status of the games|url=https://gemrb.github.io/Features.html#status|url-status=live|archive-url=|archive-date=|access-date=2020-08-29|website=GemRB homepage|language=en}}</ref>
 
+It also bundles a trivial tech demo<ref>{{Cite journal|last=Jozef|first=Šiška|date=2006|title=Dynamic Logic Programming and world state evaluation in computer games|url=http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.136.8350&rep=rep1&type=pdf|journal=20th Workshop on Logic Programming, Vienna, Austria, February 22--24, 2006|volume=|pages=|via=}}</ref> which is the first step at trying to make free content for the engine.
+
 == See also ==
 {{Portal|Free and open-source software|Video games
 }}
@@ -126,3 +127,5 @@ Support for the later ''Enhanced editions'' remakes is only partial and those re
 [[Category:MorphOS software]]
 [[Category:Solaris software]]
 [[Category:Unix software]]
+
+{{AFC submission|||ts=20200829185132|u=WanderingQuill|ns=118}}
