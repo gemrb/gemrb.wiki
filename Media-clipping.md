@@ -18,6 +18,7 @@ Google scholar has some other academic citations.
 Older:
   - bunch of videos on youtube (see [videos](video_list) for a playlist)
   - bunch of mentions on FreeGamer
+  - **https://www.gamingonlinux.com/2017/04/an-interview-with-beamdog-about-linux-gaming-they-say-its-worth-it** Praise from Beamdog
   - **http://www.gamebanshee.com/news/106895-the-infinity-engine-goes-open-source-and-cross-platform-sorta.html**
     which spawned a
       - bunch of mentions on <http://twitter.com/#!/search/gemrb> (even
