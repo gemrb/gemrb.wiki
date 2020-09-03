@@ -44,3 +44,11 @@ There are _thousands_ of changes on the way. I don't think I have or ever will b
 * lots of little bug fixes
 
 There are of course a ton more changes, many of which only matter to developers :)
+
+# Video Driver Notes
+| backend | performance | gfx notes
+----------- | ------------ | -------
+SDL1 | would be similar in most regards | should handle all gfx and options
+SDL2 | faster than master particularly on Apple devices | some stencil limitations. Objects occluded by walls are half transparent always.  
+SDL2 + OpenGL | ? | should handle all gfx and options
+SDL2 + GLES | dropped | theoretically possible to add in just a few lines of code
