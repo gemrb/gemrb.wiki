@@ -10,7 +10,7 @@ https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/GemRB
   - https://news.ycombinator.com/item?id=24258780
   - http://www.diglog.com/story/1020343.html
   - https://www.mac-emu.net/spip.php?article2330
-  - LWN: likely just the quote? https://lwn.net/Articles/829192/ or the next week's
+  - LWN: likely just a quote? https://lwn.net/Articles/829693/
 
 Felczak, Mateusz (2016). "Justice and Violence: the Study of Gameplay in the Infinite Engine cRPGs".:
 http://gamephilosophy.org/wp-content/uploads/confmanuscripts/pcg2016/Mateuz-Felcza-2016-Justice-and-Violence-the-Study-of-Gameplay-in-the-Infinite-Engine-cRPGs.pdf
