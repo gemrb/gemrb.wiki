@@ -19,6 +19,7 @@ There are _thousands_ of changes on the way. I don't think I have or ever will b
 
 * We now have a _real_ SDL 2 backend. This actually uses hardware acceleration on all platforms we support. I'm not going to pretend the performance is breathtaking (there are still outstanding issues that wont be resolved until much later), but it is _miles_ ahead of the current SDL 2 backend.
 * The new SDL 2 backend brings with it _native_ touch input. Touch input is now a first class citizen of our `View` hierarchy. It should work much better and be less buggy than before. However, I have not tested it on _real_ hardware. Bug reports are always welcome!
+* Game controller input is theoretically in place (untested and probably broken, but should be easily finished by somebody with the will)
 * `TextArea` improvements.
     * We finally have text editing capabilities; you can finally write your custom bios.
     * copy and paste is supported everywhere you can input text
