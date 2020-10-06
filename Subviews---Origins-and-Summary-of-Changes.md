@@ -50,6 +50,6 @@ There are of course a ton more changes, many of which only matter to developers 
 | backend | performance vs master | gfx notes
 ----------- | ------------ | -------
 SDL1 | should be similar in most regards | should handle all gfx and options
-SDL2 | faster, particularly on Apple devices | some stencil limitations. Objects occluded by walls are half transparent always.  
+SDL2 | faster, particularly on Apple devices | some stencil limitations. Objects occluded by walls are half transparent always. Dithering effect doesn't work. 
 SDL2 + OpenGL | not sure, but it is decent | should handle all gfx and options (where supported)
 SDL2 + GLES | dropped | theoretically possible to add in just a few lines of code
