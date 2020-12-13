@@ -1,7 +1,7 @@
 # Adding new strings (text) to the game
 Strings are in dialog.tlk, indexed by their reference number (strref, string ref).
 
-It's easiest to do it with NearInfinity or `weidu --strapp "some string"` from within the game dir (it will return the new strref). If you want to do it via NearInfinity:
+It's easiest to do it with NearInfinity or WeiDU ([instructions](https://gemrb.org/New-game.html#other-technicalities)). If you want to do it via NearInfinity:
 - open the demo as a bg2 game
 - Main menu: Search -> StringRef... -> Edit
 - Add
