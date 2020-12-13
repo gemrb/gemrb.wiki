@@ -11,6 +11,19 @@ It's easiest to do it with NearInfinity or WeiDU ([instructions](https://gemrb.o
 # New animation limitations
 Until [#1099](https://github.com/gemrb/gemrb/issues/1099) is implemented, all frames in any animation share the same 256 colour palette and support a single transparency. If you try to import a rich non-indexed image in NearInfinity to convert it to a BAM, make sure to check the preview, since it will make any palette problems completely obvious.
 
+# NearInfinity
+
+If you want to use it to explore or modify data, you can open files one by one while having
+any other game open.
+
+If you want the full experience (until [this is fixed](https://github.com/NearInfinityBrowser/NearInfinity/issues/135)):
+ - create demo/baldur.exe demo/BGConfig.exe (or pass `-t bg2tob` when invoking NI)
+ - symlink demo/data to demo/override
+
+# Area creation
+
+DLTCEP has the most comprehensive capabilities. You can open files one by one to work on them, however, if you want to add polygons or use any previews, you'll have to copy the area file and its TIS file to the host game data folder. You can't add travel regions, traps, infopoints or work on the searchmap otherwise.
+
 # Misc
 
 See also https://github.com/gemrb/gemrb/wiki/Production-workflow-for-sprite-creation
