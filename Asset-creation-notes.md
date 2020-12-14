@@ -3,7 +3,7 @@ Strings are in dialog.tlk, indexed by their reference number (strref, string ref
 
 It's easiest to do it with NearInfinity or WeiDU ([instructions](https://gemrb.org/New-game.html#other-technicalities)). If you want to do it via NearInfinity:
 - Open the demo as a bg2 game
-- Main menu: Search -> StringRef... -> Edit
+- Main menu: Edit -> String Table
 - Add
 - Input desired text and **don't forget to set at least the flag bit "Has text"**
 - Save and note the strref 
