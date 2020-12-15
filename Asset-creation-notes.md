@@ -8,6 +8,11 @@ It's easiest to do it with NearInfinity or WeiDU ([instructions](https://gemrb.o
 - Input desired text and **don't forget to set at least the flag bit "Has text"**
 - Save and note the strref 
 
+## Quick dump of all strings
+`weidu --game demo/ --traify-tlk`
+
+This plaintext format can also be converted back to a TLK, see `weidu --help`.
+
 # New animation limitations
 Until [#1099](https://github.com/gemrb/gemrb/issues/1099) is implemented, all frames in any animation share the same 256 colour palette and support a single transparency. If you try to import a rich non-indexed image in NearInfinity to convert it to a BAM, make sure to check the preview, since it will make any palette problems completely obvious.
 
