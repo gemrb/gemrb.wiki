@@ -24,6 +24,13 @@ If you want the full experience (until [this is fixed](https://github.com/NearIn
 
 DLTCEP has the most comprehensive capabilities. You can open files one by one to work on them, however, if you want to add polygons or use any previews, you'll have to copy the area file and its TIS file to the host game data folder. You can't add travel regions, traps, infopoints or work on the searchmap otherwise.
 
+# New dialog
+Easiest to write in the plaintext D format that all mods use and then converted to DLG via weidu, eg.:
+```
+weidu --game demo/ riddler.d
+mv -v riddler.dlg demo/data
+```
+
 # Misc
 
 See also https://github.com/gemrb/gemrb/wiki/Production-workflow-for-sprite-creation
