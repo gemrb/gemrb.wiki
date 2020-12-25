@@ -3,6 +3,8 @@ our English Wikipedia page back (still exists in other languagess), since it
 was removed due to a lack of outside sources and a lack of notability.
 https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/GemRB
 
+- https://www.phoronix.com/scan.php?page=news_item&px=Debian-MiniDebConf-2020-Gaming minidebconf announcement
+
 0.8.7 / 20 years:
   - https://www.gamingonlinux.com/2020/08/baldurs-gate-engine-remake-gemrb-celebrates-20-years-with-a-new-release
     - http://www.tuxmachines.org/node/141297
