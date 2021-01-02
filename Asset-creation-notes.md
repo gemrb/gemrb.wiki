@@ -40,6 +40,19 @@ mv -v riddler.dlg demo/data
 
 Add new entries to pal16.bmp and use their row index in the creature's CRE file. For pcs, one can do it through python via `GemRB.SetPlayerStat` and stats like `IE_MAJOR_COLOR`.
 
+# Specific image notes
+
+1. Inventory items. While PNG is supported for them, if you want a larger icon while dragging the item
+around the inventory, make a BAM. The first frame should be the normal icon, the second frame the
+bigger dragging one. To make the interaction more natural, make sure to set the center coordinates of
+the second frame to the image center. That way the image won't jump when you start dragging.
+
+2. When an actor drops an item to the ground (deliberately or by dying), a loot pile container is created on
+the map. In the ITM, you can specify what image to use for it. Use a BAM image! The engine uses the shadow
+color (second color in the palette) to distinguish drawing the pile normally and while hovering over it with
+the mouse (typically with an outline). So draw the image, add an outline, make sure the image looks good
+without it, generate the BAM and make sure the outline color is at the shadow color index.
+
 # Misc
 
 See also https://github.com/gemrb/gemrb/wiki/Production-workflow-for-sprite-creation
