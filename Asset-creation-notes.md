@@ -38,7 +38,10 @@ mv -v riddler.dlg demo/data
 
 # New colors for clown-colored actors
 
-Add new entries to pal16.bmp and use their row index in the creature's CRE file. For pcs, one can do it through python via `GemRB.SetPlayerStat` and stats like `IE_MAJOR_COLOR`.
+Add new entries to pal16.bmp and use their row index in the creature's CRE file. For pcs, one can do it through python via `GemRB.SetPlayerStat` and stats like `IE_MAJOR_COLOR`. 
+
+The gradients are used together with the area lightmap, so when you're in a shade, a darker color is displayed.
+Therefore they should be simple, two-color based, with varying luminosity.
 
 # Specific image notes
 
