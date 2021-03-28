@@ -56,6 +56,13 @@ color (second color in the palette) to distinguish drawing the pile normally and
 the mouse (typically with an outline). So draw the image, add an outline, make sure the image looks good
 without it, generate the BAM and make sure the outline color is at the shadow color index.
 
+# Adding entries to chitin.key
+
+Usually not needed, but helps with area editing in NI to have the ARE/WED/TIS inside. The process is
+not scripted, I don't know of any tools, so the first time it was done manually with a hex editor. See
+https://gibberlings3.github.io/iesdp/file_formats/ie_formats/key_v1.htm#keyv1_ResIndices and
+gemrb/includes/SClassID.h for the resource types.
+
 # Misc
 
 Reduce the sizes of imported pngs significantly with https://tinypng.com/!
