@@ -21,9 +21,7 @@ Until [#1099](https://github.com/gemrb/gemrb/issues/1099) is implemented, all fr
 If you want to use it to explore or modify data, you can open files one by one while having
 any other game open.
 
-If you want the full experience (until [this is fixed](https://github.com/NearInfinityBrowser/NearInfinity/issues/135)):
- - create demo/baldur.exe demo/BGConfig.exe (or pass `-t bg2tob` when invoking NI)
- - symlink demo/data to demo/override
+If you want the full experience install Near Infinity v2.2-20210501 or later.
 
 # Area creation
 
