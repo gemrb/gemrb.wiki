@@ -61,6 +61,9 @@ not scripted, I don't know of any tools, so the first time it was done manually 
 https://gibberlings3.github.io/iesdp/file_formats/ie_formats/key_v1.htm#keyv1_ResIndices and
 gemrb/includes/SClassID.h for the resource types.
 
+To fix this it's probably easiest to extend iesh, since it can already read and write KEY files. It just
+needs a method or two to add new entries: https://github.com/gemrb/iesh/blob/master/infinity/formats/key.py
+
 # Misc
 
 Reduce the sizes of imported pngs significantly with https://tinypng.com/!
