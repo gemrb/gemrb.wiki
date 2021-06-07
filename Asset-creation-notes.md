@@ -64,6 +64,11 @@ gemrb/includes/SClassID.h for the resource types.
 To fix this it's probably easiest to extend iesh, since it can already read and write KEY files. It just
 needs a method or two to add new entries: https://github.com/gemrb/iesh/blob/master/infinity/formats/key.py
 
+# GemRB demo specific notes
+
+Add any optional big files to the *gemrb-assets* repo instead, then to `cmake/fetch-demo-data.cmake`. They will get
+installed into release builds, while if you want to enjoy them locally, build the *fetch-demo-data* target (eg. `make fetch-demo-data`).
+
 # Misc
 
 Reduce the sizes of imported pngs significantly with https://tinypng.com/!
