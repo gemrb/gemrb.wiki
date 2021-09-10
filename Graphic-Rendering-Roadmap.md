@@ -7,7 +7,12 @@ Refactoring palettes would probably be the biggest effort, but also the greatest
 Once we have consolidated `Palettes` and gotten control over the texture shader program we can extend our shader to support palette lookups and shading. There are a few minor, yet annoying, additional prerequisites to this.
 
 1. We would have to somehow unify `VideoBuffer` and `Sprite2D`. They both are fundamentally `SDL_Texture`s.
-2. We would have to write our own `SDL_Surface` -> `SDL_Texture` converter to cram the "pixels" into the red channel of the SDL_Texture.
+2. We would have to write our own 8-bit `SDL_Surface` -> `SDL_Texture` converter to cram the "pixels" into the red channel of the SDL_Texture.
 3. probably need to consolidate our Rendering API under 1 or 2 functions with some kind of `RenderingContext` param to control clipping/srcrect/destrect/flags/colors
 4. probably something I haven't thought of yet.
 
+The last large effort task is to extract the `GlyphAtlas` from `Font` and make it generic so that animations use a single `Atlas` (so single/few GPU texture). This also requires a bit of a refactor to `Sprite` so that we can have disparate sprites referencing different parts of the same backing storage. This is mainly to achieve much better performance.
+
+There are some lower effort work that depends on some of the above:
+1. OpenGLES2 support: depends on gaining control of the SDL_Renderer texture shader.
+2. Zoom in/out on the game: depends on refactoring the Blitting API to include `RenderingContext` so we can scale source/dest. Also depends on removal of the "versioning" because we cannot be software scaling anything (too much effort, too poor performance).
