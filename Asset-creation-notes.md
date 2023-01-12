@@ -56,13 +56,8 @@ without it, generate the BAM and make sure the outline color is at the shadow co
 
 # Adding entries to chitin.key
 
-Usually not needed, but helps with area editing in NI to have the ARE/WED/TIS inside. The process is
-not scripted, I don't know of any tools, so the first time it was done manually with a hex editor. See
-https://gibberlings3.github.io/iesdp/file_formats/ie_formats/key_v1.htm#keyv1_ResIndices and
-gemrb/includes/SClassID.h for the resource types.
-
-To fix this it's probably easiest to extend iesh, since it can already read and write KEY files. It just
-needs a method or two to add new entries: https://github.com/gemrb/iesh/blob/master/infinity/formats/key.py
+It used to not be needed, but NI now requires an up to date chitin.key. Regenerate it whenever you add or
+remove a file with the bundled `tools/demo_key_file.py`.
 
 # GemRB demo specific notes
 
