@@ -57,7 +57,7 @@ without it, generate the BAM and make sure the outline color is at the shadow co
 # Adding entries to chitin.key
 
 It used to not be needed, but NI now requires an up to date chitin.key. Regenerate it whenever you add or
-remove a file with the bundled `tools/demo_key_file.py`.
+remove a file with the bundled updater: `python tools/demo_key_file.py demo`.
 
 # GemRB demo specific notes
 
