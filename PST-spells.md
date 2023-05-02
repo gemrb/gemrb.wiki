@@ -383,3 +383,150 @@ t_fire02
 t_gspike - spikes spring from floor
 t_smoke - grey dissipating smoke
 ```
+
+## Original's duration hacks, REd by Bubb
+
+```c++
+int CUtil::UtilRandInt(int nRange, int nWeight)
+{
+    nRange = nRange >= 1 ? nRange : 1;
+
+    int result = rand() / 100 % nRange + nWeight;
+
+    if (result >= nRange) {
+        result = nRange + -1;
+    }
+
+    if (result < 0) {
+        result = 0;
+    }
+
+    return result;
+}
+
+//------------------------------------------------------------------------------------------------------------------------------------------
+//
+// Called by the following actions when processing ability effects:
+//    31 - Spell
+//    95 - SpellPoint
+//   113 - ForceSpell
+//   114 - ForceSpellPoint
+//   160 - ApplySpell
+//   181 - ReallyForceSpell
+//   191 - SpellNoDec
+//   192 - SpellPointNoDec
+//
+//the caller filters by timing mode 0 or timing mode 3; got called on global effects as well
+
+void CGameAIBase::ApplyHardcodedSpellDurationRules(CGameEffect* pEffect, short nCasterLevel, int nSpellIDS) {
+
+    if (nSpellIDS == 1104) { // SPPR104.SPL - Detect Evil
+        uint nScaledDuration = nCasterLevel * 25 + 50;
+        if (nScaledDuration >= 300) {
+            nScaledDuration = 300;
+        }
+        pEffect->m_duration = nScaledDuration;
+        pEffect->m_durationTemp = nScaledDuration;
+    }
+    else if (nSpellIDS == 2104) { // SPWI104.SPL - Fist of Iron
+        uint nScaledDuration = nCasterLevel * 5 + 5;
+        pEffect->m_duration = nScaledDuration;
+        pEffect->m_durationTemp = nScaledDuration;
+        pEffect->m_special = 15;
+    }
+    else if (nSpellIDS == 2114) { // SPWI114.SPL - Friends
+
+        if (pEffect->m_effectId != 8) { // Colour: Change by RGB
+
+            uint randVal = this->m_objectType == 0x31 // SPRITE
+                ? CUtil::UtilRandInt(16, this->m_tempStats.m_nLuck); // Weighted [0-15]; luck as it was before this effect pass
+                : rand() % 16; // [0-15]
+
+            uint nScaledDuration = nCasterLevel * 5 + 5 + randVal;
+            pEffect->m_duration = nScaledDuration;
+            pEffect->m_durationTemp = nScaledDuration;
+        }
+
+        pEffect->m_special = 15;
+    }
+    else if (nSpellIDS == 2214) { // SPWI214.SPL - Luck
+        uint nScaledDuration = nCasterLevel * 5;
+        pEffect->m_duration = nScaledDuration;
+        pEffect->m_durationTemp = nScaledDuration;
+        pEffect->m_special = 15;
+    }
+    else if (nSpellIDS == 2216) { // SPWI216.SPL - Blur
+        uint nScaledDuration = nCasterLevel * 5 + 15;
+        pEffect->m_duration = nScaledDuration;
+        pEffect->m_durationTemp = nScaledDuration;
+        pEffect->m_special = 15;
+    }
+    else if (nSpellIDS == 2308) { // SPWI308.SPL - Tasha's Unbearable Derisive Laughter
+
+        if (pEffect->m_effectId != 195 && pEffect->m_effectId != 207) { // !(Tint Playing Screen Fade) and !(Spell Effect: Stop All Action)
+
+            uint nNewDuration;
+            uint nNewSpecial;
+
+            if (pEffect->m_effectId == 191) { // Play BAM File Not Blended
+                nNewDuration = 5;
+                nNewSpecial = (uint)this % 15 + 7;
+            }
+            else if (pEffect->m_effectId == 174) { //  Play Sound
+                nNewDuration = 1;
+                nNewSpecial = (uint)this % 15 + 7;
+            }
+            else {
+                nNewDuration = nCasterLevel * 5;
+                nNewSpecial = 7;
+            }
+
+            pEffect->m_duration = nNewDuration;
+            pEffect->m_durationTemp = nNewDuration;
+            pEffect->m_special = nNewSpecial;
+        }
+    }
+    else if (nSpellIDS == 2311) { // SPWI311.SPL - Zerthimon's Focus
+        uint nScaledDuration = nCasterLevel * 5;
+        pEffect->m_duration = nScaledDuration;
+        pEffect->m_durationTemp = nScaledDuration;
+        pEffect->m_special = 25;
+    }
+    else if (nSpellIDS == 2401) { // SPWI401.SPL - Blacksphere
+
+        if (pEffect->m_effectId == 39) { // Unconsciousness (Helpless)
+
+            pEffect->m_duration = 10;
+            pEffect->m_durationTemp = 10; // Duration (in seconds) when timing mode 6 (limited after duration) stops waiting.
+                                          // This is effectively the effect duration after the delay.
+
+            pEffect->m_special = 100; // If non-zero, duration (in ticks) when timing mode 3 (Delay/Limited) starts.
+                                      // This is effectively the delay duration used in timing mode 6,
+                                      // which timing mode 3 immediately transforms into.
+        }
+    }
+    else if (nSpellIDS == 2402) { // SPWI402.SPL - Confusion
+        uint nNewDuration = nCasterLevel + 10;
+        pEffect->m_duration = nNewDuration;
+        pEffect->m_durationTemp = nNewDuration;
+        pEffect->m_special = 25;
+    }
+    else if (nSpellIDS == 3101) { // SPIN101.SPL - Litany of Curses
+
+        if (pEffect->m_effectId != 45) { // State: Stun
+
+            uint nScaledDuration = nCasterLevel * 5; // Level that the spell was cast at, not creature level
+            if (nScaledDuration >= 30) {
+                nScaledDuration = 30;
+            }
+
+            pEffect->m_duration = nScaledDuration;
+            pEffect->m_durationTemp = nScaledDuration; // Duration (in seconds) when timing mode 6 (limited after duration) stops waiting.
+                                                       // This is effectively the effect duration after the delay.
+
+            CVariable* pVar = GetVariable("GLOBAL", "Morte_Taunt", nullptr, nullptr);
+            pEffect->m_saveMod = pVar->m_intValue; // .EFF V1 [+0x28]
+        }
+    }
+}
+```
