@@ -14,7 +14,7 @@ It's easiest to do it with NearInfinity or WeiDU ([instructions](https://gemrb.o
 This plaintext format can also be converted back to a TLK, see `weidu --help`.
 
 # New animation limitations
-Until [#1099](https://github.com/gemrb/gemrb/issues/1099) is implemented, all frames in any animation share the same 256 colour palette and support a single transparency. If you try to import a rich non-indexed image in NearInfinity to convert it to a BAM, make sure to check the preview, since it will make any palette problems completely obvious.
+Until [#1099](https://github.com/gemrb/gemrb/issues/1099) was implemented, all frames in any animation shared the same 256 colour palette and supported a single transparency. Just like the assets in the original games. Now that PVRZ based formats are supported, make sure you choose them, eg. a BAMv2 when importing through NearInfinity.
 
 # NearInfinity
 
@@ -26,6 +26,9 @@ If you want the full experience install Near Infinity v2.2-20210501 or later.
 # Area creation
 
 DLTCEP has the most comprehensive capabilities. You can open files one by one to work on them, however, if you want to add polygons or use any previews, you'll have to copy the area file and its TIS file to the host game data folder. You can't add travel regions, traps, infopoints or work on the searchmap otherwise.
+* SimDing0's guide for area creation: http://www.simpilot.net/~sc/dltcep/areamaking/main.htm
+* A newer guide is available here: https://www.gibberlings3.net/forums/topic/38344-area-creation-an-overview/
+
 
 # New dialog
 Easiest to write in the plaintext D format that all mods use and then converted to DLG via weidu, eg.:
