@@ -25,7 +25,7 @@ documented here already.
 For the purposes of this section, I am using Baldurs Gate with ToSC
 expansion installed; Version 1.3.5521.
 
-# Protocol code reverse engineering
+# Protocol Reverse Engineering Tool
 https://github.com/Jaywalker/iemitm
 
 # Notes
