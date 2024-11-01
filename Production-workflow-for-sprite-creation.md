@@ -14,4 +14,6 @@ As chilvence wrote, sprite creation for the demo and new games using GemRB can b
 
 ![](https://raw.githubusercontent.com/m7600/GemRB-demo-extension/main/Screenshot%20from%202020-11-16%2017-33-02.png)
 
+4) If you want the animation to render at a speed different from the default of 15 FPS, copy `demo/override/animfps.2da` to the relevant game's `unhardcoded` subfolder and add lines with the new BAM files and desired FPS.
+
 TODO: This process should be much shorter and efficient, especially the 3rd step.
