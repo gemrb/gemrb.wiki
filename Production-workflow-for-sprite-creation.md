@@ -16,6 +16,10 @@ TODO: testing shows a correct camera angle in the originals is a 45° angle (X =
 
 ![](https://raw.githubusercontent.com/m7600/GemRB-demo-extension/main/Screenshot%20from%202020-11-16%2017-33-02.png)
 
+3b) GemRB and NearInfinity support also the BAMv2 format, where you don't have to bother manipulating a limited palette, since there is none.
+
 4) If you want the animation to render at a speed different from the default of 15 FPS, copy `demo/override/animfps.2da` to the relevant game's `unhardcoded` subfolder and add lines with the new BAM files and desired FPS.
+
+5) For file naming, you will first have to decide which animation type to use. That will impact whether that's only one BAM or if the different animations are split into several. You can look at the [original file layouts here](https://gibberlings3.github.io/iesdp/file_formats/ie_formats/ini_anim.htm). How the GemRB numbers in avatars.2da relate to them is a bit complicated. Check the [description in this comment](https://github.com/gemrb/gemrb/blob/master/gemrb/core/CharAnimations.cpp#L700) and look up what values correspond to the types (macros) [in the header](https://github.com/gemrb/gemrb/blob/master/gemrb/core/CharAnimations.h#L71).
 
 TODO: This process should be much shorter and efficient, especially the 3rd step.
