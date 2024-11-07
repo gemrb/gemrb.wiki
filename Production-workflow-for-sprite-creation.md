@@ -8,7 +8,7 @@ As chilvence wrote, sprite creation for the demo and new games using GemRB can b
 
 2) **All of the individual frames are exported automatically**. This can be done by using a slightly modified version of a [Python script](http://clintbellanger.net/articles/isometric_tiles/) that Clint Bellanger wrote for his [FLARE](https://flarerpg.org/) project. We modify the angle to -22.5, and the range to (0,9). The rest of the orientations get mirrored automatically by GemRB.
 
-TODO: testing shows a correct camera angle in the originals is a 45° angle (X = 45, Y = 0, Z = 45). This little guide was written for the demo, where that may not be true.
+TODO: testing shows a correct camera angle in the originals is a 45° angle (X = 45, Y = 0, Z = 45). This little guide was written for the demo, where that may not be true. Perspective mode should be off, so the camera is in ortographic mode.
 
 ![](https://raw.githubusercontent.com/m7600/GemRB-demo-extension/main/Screenshot%20from%202020-11-16%2017-06-07.png)
 
