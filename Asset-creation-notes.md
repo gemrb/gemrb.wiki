@@ -41,7 +41,7 @@ mv -v riddler.dlg demo/data
 ```
 
 # New fonts
-GemRB supports the TTF format, but depending on your use case, it still has some problems we don't expect to go away until we switch to using SDL_ttf. In the interim you can emulate the originals by creating BAMv1 fonts. Shekn provided instructions for best results:
+GemRB supports the TTF format, but depending on your use case, it still has some problems we don't expect to go away until we switch to using SDL_ttf. In the interim you can emulate the originals by creating BAMv1 fonts. Shekn provided instructions for best results on a light background:
 > Render each letter in black on a pure white background. With AA, some pixels are neither black nor white, but something in between. Next, I made each pixel of the letter image that is pure white a transparent pixel (set alpha=0). All other are graduation between black to white. Finally, save it as a png, load it into Nearinfinity and save all the glyphs as a bamV1 file. As a result the engine does a nice background blending and colouring of the font. 
 
 
