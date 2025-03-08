@@ -1,4 +1,4 @@
-Since the pst version of the engine supported only a fixed list of vars, this means we can check which were actually used.
+Since the pst version of the engine supported only a fixed list of vars, this means we can check which were actually used. This is a list of variables never set in scripts or dialogs.
 
 - hardcoded:
 ```
