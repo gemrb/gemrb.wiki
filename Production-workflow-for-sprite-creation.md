@@ -28,3 +28,5 @@ This process should be much shorter and efficient, especially the 3rd step.
 There's a guide available here: https://github.com/ArtemiusI/IE-Animations/tree/main
 
 Incrementis created a Blender addon for iwd avatar creation: https://github.com/Incrementis/IE-AutoSpriter-
+
+exhuman used this Blender plugin: https://dietinghippo.itch.io/palette-studio
