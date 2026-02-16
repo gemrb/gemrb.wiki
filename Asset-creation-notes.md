@@ -47,10 +47,12 @@ GemRB supports the TTF format, but depending on your use case, it still has some
 
 # New colors for clown-colored actors
 
-Add new entries to pal16.bmp and use their row index in the creature's CRE file. For pcs, one can do it through python via `GemRB.SetPlayerStat` and stats like `IE_MAJOR_COLOR`. 
+Add new entries to pal16.bmp (or whatever 12-column palette you're using) and use their row indices in the creature's CRE file. For pcs, one can do it through python via `GemRB.SetPlayerStat` and stats like `IE_MAJOR_COLOR`. There are 6 such stats and therefore 6 customizable colors.
 
 The gradients are used together with the area lightmap, so when you're in a shade, a darker color is displayed.
-Therefore they should be simple, two-color based, with varying luminosity.
+Therefore the gradients should be simple, two-color based (e.g. from light yellow to dark orange), with varying luminosity.
+
+The actual choice of hue for clown **colors used on the rendered models does not matter!** The originals used the 3 primary and secondary colors for convenience and clarity. If you want to reduce the need to post process the exported frames, try to limit the rendered output to only 12 hues of the 6 chosen colors.
 
 # Specific image notes
 
