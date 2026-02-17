@@ -47,12 +47,28 @@ GemRB supports the TTF format, but depending on your use case, it still has some
 
 # New colors for clown-colored actors
 
-Add new entries to pal16.bmp (or whatever 12-column palette you're using) and use their row indices in the creature's CRE file. For pcs, one can do it through python via `GemRB.SetPlayerStat` and stats like `IE_MAJOR_COLOR`. There are 7 such stats and therefore 7 customizable colors. In order they are: metal, **minor**, **major**, **skin**, leather, armor, **hair**. Metal, leather and armor are typically set by equipment (through item effects), while the rest are configurable by players through character generation and inventory (in the original games).
+Add new entries to pal16.bmp (or whatever 12-column palette you're using) and use their row indices in the creature's CRE file. For pcs, one can do it through python via `GemRB.SetPlayerStat` and stats like `IE_MAJOR_COLOR`. There are 7 such stats and therefore 7 customizable colors. In order they are: metal, **minor**, **major**, **skin**, leather, armor, **hair**. Metal, leather and armor are typically set by equipment (through item effects), while the rest are configurable by players through character generation and inventory.
 
 The gradients are used together with the area lightmap, so when you're in a shade, a darker color is displayed.
 Therefore the gradients should be simple, two-color based (e.g. from light yellow to dark orange), with varying luminosity.
 
-The actual choice of hue for clown **colors used on the rendered models does not matter!** The originals used the 3 primary and secondary colors for convenience and clarity. If you want to reduce the need for post processing the exported frames, try to limit the rendered output to only 12 hues of the 7 chosen colors.
+## Palette for new clown-colored character models
+The actual choice of hue for clown **colors used on the rendered models does not matter!** The originals used the 3 primary and secondary colors for convenience and clarity. If you want to reduce the need for post processing the exported frames, try to limit the rendered output to only 12 hues of the 7 chosen rendering colors.
+
+Combining all this information means that the palette you use to render the models should be structured like this (reading left to right):
+| | | | | | | | | | | | |
+| --- | --- |--- |--- |--- |--- |--- |--- |--- |--- |--- |--- |
+| Transparency color  | Shadow color  | (skip | to | next | line, | this | is | just | for | legibility) | 
+| Metal 1  | Metal 2  |  Metal 3  |  Metal 4  |  Metal 5  |  Metal 6  |  Metal 7  |  Metal 8  |  Metal 9  |  Metal 10  |  Metal 11  |  Metal 12  |
+| **Minor** 1  | Minor 2  |  Minor 3  |  Minor 4  |  Minor 5  |  Minor 6  |  Minor 7  |  Minor 8  |  Minor 9  |  Minor 10  |  Minor 11  |  Minor 12  |
+| **Major** 1  | Major 2  |  Major 3  |  Major 4  |  Major 5  |  Major 6  |  Major 7  |  Major 8  |  Major 9  |  Major 10  |  Major 11  |  Major 12  |
+| **Skin** 1  | Skin 2  |  Skin 3  |  Skin 4  |  Skin 5  |  Skin 6  |  Skin 7  |  Skin 8  |  Skin 9  |  Skin 10  |  Skin 11  |  Skin 12  |
+| Leather 1  | Leather 2  |  Leather 3  |  Leather 4  |  Leather 5  |  Leather 6  |  Leather 7  |  Leather 8  |  Leather 9  |  Leather 10  |  Leather 11  |  Leather 12  |
+| Armor 1  | Armor 2  |  Armor 3  |  Armor 4  |  Armor 5  |  Armor 6  |  Armor 7  |  Armor 8  |  Armor 9  |  Armor 10  |  Armor 11  |  Armor 12  |
+| **Hair** 1  | Hair 2  |  Hair 3  |  Hair 4  |  Hair 5  |  Hair 6  |  Hair 7  |  Hair 8  |  Hair 9  |  Hair 10  |  Hair 11  |  Hair 12  |
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... |
+
+So there's 2 special colors, then the main range starts with metal having colors 3-14 and so on. *All* the other colors after hair will get ignored.
 
 # Specific image notes
 
