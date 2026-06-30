@@ -3,6 +3,8 @@ our English Wikipedia page back (still exists in other languagess), since it
 was removed due to a lack of outside sources and a lack of notability. See draft after list of clippings.
 https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/GemRB
 
+2026: Baldur's Gate 2 hat in 26 Jahren über 2.000 neue Inhalte bekommen - nur das Wasser ist für die Macher ein Albtraum https://www.gamestar.de/artikel/baldurs-gate-2-mods-entwickler,3455373.html
+
 - https://www.phoronix.com/scan.php?page=news_item&px=Debian-MiniDebConf-2020-Gaming minidebconf announcement
 
 0.8.7 / 20 years:
