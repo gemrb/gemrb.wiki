@@ -29,6 +29,7 @@ any other game open.
 DLTCEP has the most comprehensive capabilities. You can open files one by one to work on them, however, if you want to add polygons or use any previews, you'll have to copy the area file and its TIS file to the host game data folder. You can't add travel regions, traps, infopoints or work on the searchmap otherwise.
 * SimDing0's guide for area creation: http://www.simpilot.net/~sc/dltcep/areamaking/main.htm
 * A newer guide is available here: https://www.gibberlings3.net/forums/topic/38344-area-creation-an-overview/
+* handy new tool for easy searchmap painting and wallgroup creation: https://www.gibberlings3.net/forums/topic/41794-the-weditor-a-little-tool-for-wallgroup-and-auxiliary-map-editing/
 
 
 # New dialog
